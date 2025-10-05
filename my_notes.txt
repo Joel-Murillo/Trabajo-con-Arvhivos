@@ -1,0 +1,3 @@
+Primera nota: Hola mi nombre es Joel.
+Segunda nota: Naci el 04 de Mayo del 2007.
+Tercera nota: Estudio en la Universidad Estatal Amazonica.
